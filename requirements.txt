@@ -1,0 +1,39 @@
+# Academic Document Translation with Formatting Preservation
+# Core dependencies for professional-grade translation system
+
+# CrewAI and LangChain
+crewai>=0.28.0
+langchain>=0.1.0
+langchain-openai>=0.1.0
+langchain-groq>=0.1.0
+
+# Document processing
+python-docx>=0.8.11
+
+# Token counting and cost estimation
+tiktoken>=0.5.0
+
+# HTTP requests and API handling
+requests>=2.31.0
+httpx>=0.25.0
+
+# Data processing and utilities
+pydantic>=2.0.0
+typing-extensions>=4.5.0
+
+# Logging and monitoring
+structlog>=23.1.0
+
+# Development and testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+black>=23.0.0
+flake8>=6.0.0
+
+# Optional: For future PDF support
+# PyPDF2>=3.0.0
+# pdfplumber>=0.9.0
+
+# Optional: For enhanced formatting
+# lxml>=4.9.0
+# beautifulsoup4>=4.12.0

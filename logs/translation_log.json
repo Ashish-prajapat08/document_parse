@@ -1,0 +1,19 @@
+{"session_id": "20250913_111620", "timestamp": "2025-09-13T11:16:20.519996", "event": "session_start", "input_file": "test.docx", "target_language": "Hindi", "model_name": "gpt-3.5-turbo"}
+{"session_id": "20250913_111620", "timestamp": "2025-09-13T11:16:20.520153", "event": "batch_start", "batch_number": 1, "total_batches": 3, "token_count": 1000, "estimated_cost": 0.002}
+{"session_id": "20250913_111620", "timestamp": "2025-09-13T11:16:20.520185", "event": "batch_complete", "batch_number": 1, "time_taken": 5.5, "actual_tokens_used": 1200, "actual_cost": 0.0025}
+{"session_id": "20250913_111620", "timestamp": "2025-09-13T11:16:20.520208", "event": "progress", "level": "info", "message": "Test progress message"}
+{"session_id": "20250913_111620", "timestamp": "2025-09-13T11:16:20.520225", "event": "error", "error_type": "test_error", "error_message": "This is a test error message", "batch_number": 1}
+{"session_id": "20250913_111620", "timestamp": "2025-09-13T11:16:20.520244", "event": "session_complete", "output_file": "output.docx", "total_time": 15.5, "total_tokens": 3600, "total_cost": 0.0075}
+{"session_id": "20250913_111823", "timestamp": "2025-09-13T11:18:23.045885", "event": "session_start", "input_file": "test.docx", "target_language": "Hindi", "model_name": "gpt-3.5-turbo"}
+{"session_id": "20250913_111823", "timestamp": "2025-09-13T11:18:23.046038", "event": "batch_start", "batch_number": 1, "total_batches": 3, "token_count": 1000, "estimated_cost": 0.002}
+{"session_id": "20250913_111823", "timestamp": "2025-09-13T11:18:23.046070", "event": "batch_complete", "batch_number": 1, "time_taken": 5.5, "actual_tokens_used": 1200, "actual_cost": 0.0025}
+{"session_id": "20250913_111823", "timestamp": "2025-09-13T11:18:23.046095", "event": "progress", "level": "info", "message": "Test progress message"}
+{"session_id": "20250913_111823", "timestamp": "2025-09-13T11:18:23.046350", "event": "error", "error_type": "test_error", "error_message": "This is a test error message", "batch_number": 1}
+{"session_id": "20250913_111823", "timestamp": "2025-09-13T11:18:23.046386", "event": "session_complete", "output_file": "output.docx", "total_time": 15.5, "total_tokens": 3600, "total_cost": 0.0075}
+{"session_id": "20250913_113731", "timestamp": "2025-09-13T11:37:31.753989", "event": "progress", "level": "info", "message": "Test progress message"}
+{"session_id": "20250913_134406", "timestamp": "2025-09-13T13:44:06.537192", "event": "session_start", "input_file": "document.docx", "target_language": "Hindi", "model_name": "gpt-3.5-turbo"}
+{"session_id": "20250913_134406", "timestamp": "2025-09-13T13:44:06.537710", "event": "progress", "level": "info", "message": "Step 1: Parsing document structure"}
+{"session_id": "20250913_134406", "timestamp": "2025-09-13T13:44:06.538308", "event": "error", "error_type": "parsing_error", "error_message": "Attempt 1 failed: Package not found at 'document.docx'", "batch_number": null}
+{"session_id": "20250913_134406", "timestamp": "2025-09-13T13:44:07.544004", "event": "error", "error_type": "parsing_error", "error_message": "Attempt 2 failed: Package not found at 'document.docx'", "batch_number": null}
+{"session_id": "20250913_134406", "timestamp": "2025-09-13T13:44:08.549421", "event": "error", "error_type": "flow_error", "error_message": "Package not found at 'document.docx'", "batch_number": null}
+{"session_id": "20250913_134406", "timestamp": "2025-09-13T13:44:08.549895", "event": "progress", "level": "info", "message": "Translation failed: Package not found at 'document.docx'"}

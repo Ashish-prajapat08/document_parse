@@ -114,6 +114,15 @@ class FormattingAgent:
                 # Clean and apply translation
                 cleaned_text = self._clean_translated_text(translated_text)
                 para["text"] = cleaned_text
+                
+                # Update the first run with the translated text to preserve formatting
+                if para.get("runs") and len(para["runs"]) > 0:
+                    para["runs"][0]["text"] = cleaned_text
+                    # Clear other runs to avoid duplication
+                    para["runs"] = para["runs"][:1]
+                else:
+                    # Create a new run if none exist
+                    para["runs"] = [{"text": cleaned_text, "bold": False, "italic": False, "underline": False}]
                 break
     
     def _apply_table_cell_translation(self, document: Dict[str, Any], original_segment: Dict[str, Any], 
@@ -137,6 +146,12 @@ class FormattingAgent:
                                 # Also update paragraphs within the cell
                                 for para in cell.get("paragraphs", []):
                                     para["text"] = cleaned_text
+                                    # Update runs for proper formatting
+                                    if para.get("runs") and len(para["runs"]) > 0:
+                                        para["runs"][0]["text"] = cleaned_text
+                                        para["runs"] = para["runs"][:1]
+                                    else:
+                                        para["runs"] = [{"text": cleaned_text, "bold": False, "italic": False, "underline": False}]
                                 break
                         break
                 break

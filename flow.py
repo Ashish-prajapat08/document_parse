@@ -308,7 +308,7 @@ class TranslationFlow:
     def _generate_output_document(self, formatted_document: Dict[str, Any], input_doc: str) -> str:
         """Generate the final output document."""
         # Create output directory
-        output_dir = Path("–")
+        output_dir = Path("output")
         output_dir.mkdir(exist_ok=True)
         
         # Generate output filename

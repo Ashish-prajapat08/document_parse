@@ -36,11 +36,17 @@ project-root/
 ### 1. Installation
 
 ```bash
-# Clone or download the project
-cd /path/to/project
+# Step 1: Virtual environment banao
+python3 -m venv crewai_env
 
-# Install dependencies
-pip install -r requirements.txt
+# Step 2: Activate karo
+# Mac/Linux
+source crewai_env/bin/activate
+# Windows
+crewai_env\Scripts\activate
+
+# Step 3: Install dependencies
+pip3 install -r requirements.txt
 ```
 
 ### 2. Environment Setup

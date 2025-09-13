@@ -179,3 +179,27 @@
 {"session_id": "20250913_150953", "timestamp": "2025-09-13T15:10:43.426262", "event": "progress", "level": "info", "message": "Step 5: Formatting and reconstructing document"}
 {"session_id": "20250913_150953", "timestamp": "2025-09-13T15:10:43.507751", "event": "session_complete", "output_file": "output/document_translated_hi.docx", "total_time": 49.9230010509491, "total_tokens": 1876, "total_cost": 0.002814}
 {"session_id": "20250913_150953", "timestamp": "2025-09-13T15:10:43.507985", "event": "progress", "level": "info", "message": "Translation completed successfully in 49.92s"}
+{"session_id": "20250913_162308", "timestamp": "2025-09-13T16:23:08.333587", "event": "session_start", "input_file": "document.docx", "target_language": "Hindi", "model_name": "gpt-3.5-turbo"}
+{"session_id": "20250913_162308", "timestamp": "2025-09-13T16:23:08.333737", "event": "progress", "level": "info", "message": "Step 1: Parsing document structure"}
+{"session_id": "20250913_162308", "timestamp": "2025-09-13T16:23:08.355650", "event": "progress", "level": "info", "message": "Step 2: Analyzing document structure"}
+{"session_id": "20250913_162308", "timestamp": "2025-09-13T16:23:08.355774", "event": "progress", "level": "info", "message": "Step 3: Breaking down document into batches"}
+{"session_id": "20250913_162308", "timestamp": "2025-09-13T16:23:08.356834", "event": "progress", "level": "info", "message": "Step 4: Translating document batches"}
+{"session_id": "20250913_162308", "timestamp": "2025-09-13T16:23:08.356888", "event": "batch_start", "batch_number": 1, "total_batches": 2, "token_count": 264, "estimated_cost": 0.00039600000000000003}
+{"session_id": "20250913_162308", "timestamp": "2025-09-13T16:23:08.454968", "event": "batch_complete", "batch_number": 1, "time_taken": 0.09807991981506348, "actual_tokens_used": 262, "actual_cost": 0.000393}
+{"session_id": "20250913_162308", "timestamp": "2025-09-13T16:23:08.455046", "event": "batch_start", "batch_number": 2, "total_batches": 2, "token_count": 250, "estimated_cost": 0.000375}
+{"session_id": "20250913_162308", "timestamp": "2025-09-13T16:23:08.480095", "event": "batch_complete", "batch_number": 2, "time_taken": 0.025046586990356445, "actual_tokens_used": 248, "actual_cost": 0.000372}
+{"session_id": "20250913_162308", "timestamp": "2025-09-13T16:23:08.480167", "event": "progress", "level": "info", "message": "Step 5: Formatting and reconstructing document"}
+{"session_id": "20250913_162308", "timestamp": "2025-09-13T16:23:08.503020", "event": "session_complete", "output_file": "–/document_translated_hi.docx", "total_time": 0.16942882537841797, "total_tokens": 510, "total_cost": 0.0007650000000000001}
+{"session_id": "20250913_162308", "timestamp": "2025-09-13T16:23:08.503153", "event": "progress", "level": "info", "message": "Translation completed successfully in 0.17s"}
+{"session_id": "20250913_230049", "timestamp": "2025-09-13T23:00:49.226608", "event": "session_start", "input_file": "document.docx", "target_language": "Hindi", "model_name": "gpt-3.5-turbo"}
+{"session_id": "20250913_230049", "timestamp": "2025-09-13T23:00:49.226912", "event": "progress", "level": "info", "message": "Step 1: Parsing document structure"}
+{"session_id": "20250913_230049", "timestamp": "2025-09-13T23:00:49.246380", "event": "progress", "level": "info", "message": "Step 2: Analyzing document structure"}
+{"session_id": "20250913_230049", "timestamp": "2025-09-13T23:00:49.246492", "event": "progress", "level": "info", "message": "Step 3: Breaking down document into batches"}
+{"session_id": "20250913_230049", "timestamp": "2025-09-13T23:00:49.247165", "event": "progress", "level": "info", "message": "Step 4: Translating document batches"}
+{"session_id": "20250913_230049", "timestamp": "2025-09-13T23:00:49.247199", "event": "batch_start", "batch_number": 1, "total_batches": 2, "token_count": 264, "estimated_cost": 0.00039600000000000003}
+{"session_id": "20250913_230049", "timestamp": "2025-09-13T23:00:49.319523", "event": "batch_complete", "batch_number": 1, "time_taken": 0.07232427597045898, "actual_tokens_used": 262, "actual_cost": 0.000393}
+{"session_id": "20250913_230049", "timestamp": "2025-09-13T23:00:49.319603", "event": "batch_start", "batch_number": 2, "total_batches": 2, "token_count": 250, "estimated_cost": 0.000375}
+{"session_id": "20250913_230049", "timestamp": "2025-09-13T23:00:49.343093", "event": "batch_complete", "batch_number": 2, "time_taken": 0.02349114418029785, "actual_tokens_used": 248, "actual_cost": 0.000372}
+{"session_id": "20250913_230049", "timestamp": "2025-09-13T23:00:49.343164", "event": "progress", "level": "info", "message": "Step 5: Formatting and reconstructing document"}
+{"session_id": "20250913_230049", "timestamp": "2025-09-13T23:00:49.365611", "event": "session_complete", "output_file": "output/document_translated_hi.docx", "total_time": 0.13899803161621094, "total_tokens": 510, "total_cost": 0.0007650000000000001}
+{"session_id": "20250913_230049", "timestamp": "2025-09-13T23:00:49.365728", "event": "progress", "level": "info", "message": "Translation completed successfully in 0.14s"}

@@ -216,7 +216,7 @@ Environment Variables:
 
         start_time = time.time()
         
-        results = flow.run("document.docx", args.target_language)
+        results = flow.run(args.input_file, args.target_language)
         print("control 809000")
         total_time = time.time() - start_time
         

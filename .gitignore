@@ -1,1 +1,4 @@
 .env
+crewai_env
+venv
+__pycache__

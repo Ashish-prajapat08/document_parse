@@ -17,3 +17,165 @@
 {"session_id": "20250913_134406", "timestamp": "2025-09-13T13:44:07.544004", "event": "error", "error_type": "parsing_error", "error_message": "Attempt 2 failed: Package not found at 'document.docx'", "batch_number": null}
 {"session_id": "20250913_134406", "timestamp": "2025-09-13T13:44:08.549421", "event": "error", "error_type": "flow_error", "error_message": "Package not found at 'document.docx'", "batch_number": null}
 {"session_id": "20250913_134406", "timestamp": "2025-09-13T13:44:08.549895", "event": "progress", "level": "info", "message": "Translation failed: Package not found at 'document.docx'"}
+{"session_id": "20250913_143144", "timestamp": "2025-09-13T14:31:44.773145", "event": "session_start", "input_file": "document.docx", "target_language": "Hindi", "model_name": "gpt-3.5-turbo"}
+{"session_id": "20250913_143144", "timestamp": "2025-09-13T14:31:44.779197", "event": "progress", "level": "info", "message": "Step 1: Parsing document structure"}
+{"session_id": "20250913_143144", "timestamp": "2025-09-13T14:31:44.784793", "event": "error", "error_type": "parsing_error", "error_message": "Attempt 1 failed: Package not found at 'document.docx'", "batch_number": null}
+{"session_id": "20250913_143144", "timestamp": "2025-09-13T14:31:45.787560", "event": "error", "error_type": "parsing_error", "error_message": "Attempt 2 failed: Package not found at 'document.docx'", "batch_number": null}
+{"session_id": "20250913_143144", "timestamp": "2025-09-13T14:31:46.789597", "event": "error", "error_type": "flow_error", "error_message": "Package not found at 'document.docx'", "batch_number": null}
+{"session_id": "20250913_143144", "timestamp": "2025-09-13T14:31:46.789930", "event": "progress", "level": "info", "message": "Translation failed: Package not found at 'document.docx'"}
+{"session_id": "20250913_143234", "timestamp": "2025-09-13T14:32:34.346197", "event": "session_start", "input_file": "document.docx", "target_language": "Hindi", "model_name": "gpt-3.5-turbo"}
+{"session_id": "20250913_143234", "timestamp": "2025-09-13T14:32:34.349321", "event": "progress", "level": "info", "message": "Step 1: Parsing document structure"}
+{"session_id": "20250913_143234", "timestamp": "2025-09-13T14:32:34.350278", "event": "error", "error_type": "parsing_error", "error_message": "Attempt 1 failed: Package not found at 'document.docx'", "batch_number": null}
+{"session_id": "20250913_143234", "timestamp": "2025-09-13T14:32:35.356075", "event": "error", "error_type": "parsing_error", "error_message": "Attempt 2 failed: Package not found at 'document.docx'", "batch_number": null}
+{"session_id": "20250913_143234", "timestamp": "2025-09-13T14:32:36.361672", "event": "error", "error_type": "flow_error", "error_message": "Package not found at 'document.docx'", "batch_number": null}
+{"session_id": "20250913_143234", "timestamp": "2025-09-13T14:32:36.361839", "event": "progress", "level": "info", "message": "Translation failed: Package not found at 'document.docx'"}
+{"session_id": "20250913_143526", "timestamp": "2025-09-13T14:35:27.133394", "event": "session_start", "input_file": "document.docx", "target_language": "Hindi", "model_name": "gpt-3.5-turbo"}
+{"session_id": "20250913_143526", "timestamp": "2025-09-13T14:35:27.137867", "event": "progress", "level": "info", "message": "Step 1: Parsing document structure"}
+{"session_id": "20250913_143526", "timestamp": "2025-09-13T14:35:27.139006", "event": "error", "error_type": "parsing_error", "error_message": "Attempt 1 failed: Package not found at 'document.docx'", "batch_number": null}
+{"session_id": "20250913_143526", "timestamp": "2025-09-13T14:35:28.143635", "event": "error", "error_type": "parsing_error", "error_message": "Attempt 2 failed: Package not found at 'document.docx'", "batch_number": null}
+{"session_id": "20250913_143526", "timestamp": "2025-09-13T14:35:29.149106", "event": "error", "error_type": "flow_error", "error_message": "Package not found at 'document.docx'", "batch_number": null}
+{"session_id": "20250913_143526", "timestamp": "2025-09-13T14:35:29.149475", "event": "progress", "level": "info", "message": "Translation failed: Package not found at 'document.docx'"}
+{"session_id": "20250913_143633", "timestamp": "2025-09-13T14:36:33.377949", "event": "session_start", "input_file": "document.docx", "target_language": "Hindi", "model_name": "gpt-3.5-turbo"}
+{"session_id": "20250913_143633", "timestamp": "2025-09-13T14:36:33.378517", "event": "progress", "level": "info", "message": "Step 1: Parsing document structure"}
+{"session_id": "20250913_143633", "timestamp": "2025-09-13T14:36:33.380403", "event": "error", "error_type": "parsing_error", "error_message": "Attempt 1 failed: Package not found at 'document.docx'", "batch_number": null}
+{"session_id": "20250913_143633", "timestamp": "2025-09-13T14:36:34.381105", "event": "error", "error_type": "parsing_error", "error_message": "Attempt 2 failed: Package not found at 'document.docx'", "batch_number": null}
+{"session_id": "20250913_143633", "timestamp": "2025-09-13T14:36:35.387218", "event": "error", "error_type": "flow_error", "error_message": "Package not found at 'document.docx'", "batch_number": null}
+{"session_id": "20250913_143633", "timestamp": "2025-09-13T14:36:35.387716", "event": "progress", "level": "info", "message": "Translation failed: Package not found at 'document.docx'"}
+{"session_id": "20250913_143715", "timestamp": "2025-09-13T14:37:15.110398", "event": "session_start", "input_file": "document.docx", "target_language": "Hindi", "model_name": "gpt-3.5-turbo"}
+{"session_id": "20250913_143715", "timestamp": "2025-09-13T14:37:15.110875", "event": "progress", "level": "info", "message": "Step 1: Parsing document structure"}
+{"session_id": "20250913_143715", "timestamp": "2025-09-13T14:37:15.111368", "event": "error", "error_type": "parsing_error", "error_message": "Attempt 1 failed: Package not found at 'document.docx'", "batch_number": null}
+{"session_id": "20250913_143715", "timestamp": "2025-09-13T14:37:16.113880", "event": "error", "error_type": "parsing_error", "error_message": "Attempt 2 failed: Package not found at 'document.docx'", "batch_number": null}
+{"session_id": "20250913_143715", "timestamp": "2025-09-13T14:37:17.117482", "event": "error", "error_type": "flow_error", "error_message": "Package not found at 'document.docx'", "batch_number": null}
+{"session_id": "20250913_143715", "timestamp": "2025-09-13T14:37:17.117811", "event": "progress", "level": "info", "message": "Translation failed: Package not found at 'document.docx'"}
+{"session_id": "20250913_143758", "timestamp": "2025-09-13T14:37:58.484615", "event": "session_start", "input_file": "hey there i am aryan", "target_language": "Hindi", "model_name": "gpt-3.5-turbo"}
+{"session_id": "20250913_143758", "timestamp": "2025-09-13T14:37:58.485148", "event": "progress", "level": "info", "message": "Step 1: Parsing document structure"}
+{"session_id": "20250913_143758", "timestamp": "2025-09-13T14:37:58.485412", "event": "error", "error_type": "parsing_error", "error_message": "Attempt 1 failed: Package not found at 'hey there i am aryan'", "batch_number": null}
+{"session_id": "20250913_143758", "timestamp": "2025-09-13T14:37:59.489135", "event": "error", "error_type": "parsing_error", "error_message": "Attempt 2 failed: Package not found at 'hey there i am aryan'", "batch_number": null}
+{"session_id": "20250913_143758", "timestamp": "2025-09-13T14:38:00.494806", "event": "error", "error_type": "flow_error", "error_message": "Package not found at 'hey there i am aryan'", "batch_number": null}
+{"session_id": "20250913_143758", "timestamp": "2025-09-13T14:38:00.495079", "event": "progress", "level": "info", "message": "Translation failed: Package not found at 'hey there i am aryan'"}
+{"session_id": "20250913_143931", "timestamp": "2025-09-13T14:39:31.479104", "event": "session_start", "input_file": "hey there i am aryan", "target_language": "Hindi", "model_name": "gpt-3.5-turbo"}
+{"session_id": "20250913_143931", "timestamp": "2025-09-13T14:39:31.479608", "event": "progress", "level": "info", "message": "Step 1: Parsing document structure"}
+{"session_id": "20250913_143931", "timestamp": "2025-09-13T14:39:31.479895", "event": "error", "error_type": "parsing_error", "error_message": "Attempt 1 failed: Package not found at 'hey there i am aryan'", "batch_number": null}
+{"session_id": "20250913_143931", "timestamp": "2025-09-13T14:39:32.484739", "event": "error", "error_type": "parsing_error", "error_message": "Attempt 2 failed: Package not found at 'hey there i am aryan'", "batch_number": null}
+{"session_id": "20250913_143931", "timestamp": "2025-09-13T14:39:33.490414", "event": "error", "error_type": "flow_error", "error_message": "Package not found at 'hey there i am aryan'", "batch_number": null}
+{"session_id": "20250913_143931", "timestamp": "2025-09-13T14:39:33.490670", "event": "progress", "level": "info", "message": "Translation failed: Package not found at 'hey there i am aryan'"}
+{"session_id": "20250913_144139", "timestamp": "2025-09-13T14:41:39.210013", "event": "session_start", "input_file": "document.docx", "target_language": "Hindi", "model_name": "gpt-3.5-turbo"}
+{"session_id": "20250913_144139", "timestamp": "2025-09-13T14:41:39.210565", "event": "progress", "level": "info", "message": "Step 1: Parsing document structure"}
+{"session_id": "20250913_144139", "timestamp": "2025-09-13T14:41:39.211143", "event": "error", "error_type": "parsing_error", "error_message": "Attempt 1 failed: Package not found at 'document.docx'", "batch_number": null}
+{"session_id": "20250913_144139", "timestamp": "2025-09-13T14:41:40.216466", "event": "error", "error_type": "parsing_error", "error_message": "Attempt 2 failed: Package not found at 'document.docx'", "batch_number": null}
+{"session_id": "20250913_144139", "timestamp": "2025-09-13T14:41:41.217715", "event": "error", "error_type": "flow_error", "error_message": "Package not found at 'document.docx'", "batch_number": null}
+{"session_id": "20250913_144139", "timestamp": "2025-09-13T14:41:41.218047", "event": "progress", "level": "info", "message": "Translation failed: Package not found at 'document.docx'"}
+{"session_id": "20250913_144334", "timestamp": "2025-09-13T14:43:34.814884", "event": "session_start", "input_file": "document.docx", "target_language": "Hindi", "model_name": "gpt-3.5-turbo"}
+{"session_id": "20250913_144334", "timestamp": "2025-09-13T14:43:34.815299", "event": "progress", "level": "info", "message": "Step 1: Parsing document structure"}
+{"session_id": "20250913_144334", "timestamp": "2025-09-13T14:43:34.815788", "event": "error", "error_type": "parsing_error", "error_message": "Attempt 1 failed: Package not found at 'document.docx'", "batch_number": null}
+{"session_id": "20250913_144334", "timestamp": "2025-09-13T14:43:35.821538", "event": "error", "error_type": "parsing_error", "error_message": "Attempt 2 failed: Package not found at 'document.docx'", "batch_number": null}
+{"session_id": "20250913_144334", "timestamp": "2025-09-13T14:43:36.823762", "event": "error", "error_type": "flow_error", "error_message": "Package not found at 'document.docx'", "batch_number": null}
+{"session_id": "20250913_144334", "timestamp": "2025-09-13T14:43:36.823961", "event": "progress", "level": "info", "message": "Translation failed: Package not found at 'document.docx'"}
+{"session_id": "20250913_144623", "timestamp": "2025-09-13T14:46:23.450325", "event": "session_start", "input_file": "document.docx", "target_language": "Hindi", "model_name": "gpt-3.5-turbo"}
+{"session_id": "20250913_144623", "timestamp": "2025-09-13T14:46:23.450828", "event": "progress", "level": "info", "message": "Step 1: Parsing document structure"}
+{"session_id": "20250913_144623", "timestamp": "2025-09-13T14:46:23.451280", "event": "error", "error_type": "parsing_error", "error_message": "Attempt 1 failed: Package not found at 'document.docx'", "batch_number": null}
+{"session_id": "20250913_144623", "timestamp": "2025-09-13T14:46:24.456792", "event": "error", "error_type": "parsing_error", "error_message": "Attempt 2 failed: Package not found at 'document.docx'", "batch_number": null}
+{"session_id": "20250913_144623", "timestamp": "2025-09-13T14:46:25.459839", "event": "error", "error_type": "flow_error", "error_message": "Package not found at 'document.docx'", "batch_number": null}
+{"session_id": "20250913_144623", "timestamp": "2025-09-13T14:46:25.460104", "event": "progress", "level": "info", "message": "Translation failed: Package not found at 'document.docx'"}
+{"session_id": "20250913_144859", "timestamp": "2025-09-13T14:48:59.082771", "event": "session_start", "input_file": "document.docx", "target_language": "Hindi", "model_name": "gpt-3.5-turbo"}
+{"session_id": "20250913_144859", "timestamp": "2025-09-13T14:48:59.083163", "event": "progress", "level": "info", "message": "Step 1: Parsing document structure"}
+{"session_id": "20250913_144859", "timestamp": "2025-09-13T14:48:59.084012", "event": "error", "error_type": "parsing_error", "error_message": "Attempt 1 failed: Package not found at 'document.docx'", "batch_number": null}
+{"session_id": "20250913_144859", "timestamp": "2025-09-13T14:49:00.089569", "event": "error", "error_type": "parsing_error", "error_message": "Attempt 2 failed: Package not found at 'document.docx'", "batch_number": null}
+{"session_id": "20250913_144859", "timestamp": "2025-09-13T14:49:01.091331", "event": "error", "error_type": "flow_error", "error_message": "Package not found at 'document.docx'", "batch_number": null}
+{"session_id": "20250913_144859", "timestamp": "2025-09-13T14:49:01.091659", "event": "progress", "level": "info", "message": "Translation failed: Package not found at 'document.docx'"}
+{"session_id": "20250913_144936", "timestamp": "2025-09-13T14:49:36.188621", "event": "session_start", "input_file": "document.docx", "target_language": "Hindi", "model_name": "gpt-3.5-turbo"}
+{"session_id": "20250913_144936", "timestamp": "2025-09-13T14:49:36.189088", "event": "progress", "level": "info", "message": "Step 1: Parsing document structure"}
+{"session_id": "20250913_144936", "timestamp": "2025-09-13T14:49:36.251064", "event": "progress", "level": "info", "message": "Step 2: Analyzing document structure"}
+{"session_id": "20250913_144936", "timestamp": "2025-09-13T14:49:36.251372", "event": "progress", "level": "info", "message": "Step 3: Breaking down document into batches"}
+{"session_id": "20250913_144936", "timestamp": "2025-09-13T14:49:36.254506", "event": "progress", "level": "info", "message": "Step 4: Translating document batches"}
+{"session_id": "20250913_144936", "timestamp": "2025-09-13T14:49:36.254768", "event": "batch_start", "batch_number": 1, "total_batches": 2, "token_count": 264, "estimated_cost": 0.00039600000000000003}
+{"session_id": "20250913_144936", "timestamp": "2025-09-13T14:49:36.597514", "event": "batch_complete", "batch_number": 1, "time_taken": 0.34264492988586426, "actual_tokens_used": 262, "actual_cost": 0.000393}
+{"session_id": "20250913_144936", "timestamp": "2025-09-13T14:49:36.597735", "event": "batch_start", "batch_number": 2, "total_batches": 2, "token_count": 250, "estimated_cost": 0.000375}
+{"session_id": "20250913_144936", "timestamp": "2025-09-13T14:49:36.646179", "event": "batch_complete", "batch_number": 2, "time_taken": 0.04844403266906738, "actual_tokens_used": 248, "actual_cost": 0.000372}
+{"session_id": "20250913_144936", "timestamp": "2025-09-13T14:49:36.646316", "event": "progress", "level": "info", "message": "Step 5: Formatting and reconstructing document"}
+{"session_id": "20250913_144936", "timestamp": "2025-09-13T14:49:36.724962", "event": "session_complete", "output_file": "output/document_translated_hi.docx", "total_time": 0.5363330841064453, "total_tokens": 510, "total_cost": 0.0007650000000000001}
+{"session_id": "20250913_144936", "timestamp": "2025-09-13T14:49:36.725252", "event": "progress", "level": "info", "message": "Translation completed successfully in 0.54s"}
+{"session_id": "20250913_145113", "timestamp": "2025-09-13T14:51:13.888022", "event": "session_start", "input_file": "document.docx", "target_language": "Hindi", "model_name": "gpt-3.5-turbo"}
+{"session_id": "20250913_145113", "timestamp": "2025-09-13T14:51:13.888953", "event": "progress", "level": "info", "message": "Step 1: Parsing document structure"}
+{"session_id": "20250913_145113", "timestamp": "2025-09-13T14:51:13.944272", "event": "progress", "level": "info", "message": "Step 2: Analyzing document structure"}
+{"session_id": "20250913_145113", "timestamp": "2025-09-13T14:51:13.944635", "event": "progress", "level": "info", "message": "Step 3: Breaking down document into batches"}
+{"session_id": "20250913_145113", "timestamp": "2025-09-13T14:51:13.953482", "event": "progress", "level": "info", "message": "Step 4: Translating document batches"}
+{"session_id": "20250913_145113", "timestamp": "2025-09-13T14:51:13.953682", "event": "batch_start", "batch_number": 1, "total_batches": 2, "token_count": 264, "estimated_cost": 0.00039600000000000003}
+{"session_id": "20250913_145113", "timestamp": "2025-09-13T14:51:14.202450", "event": "batch_complete", "batch_number": 1, "time_taken": 0.2487640380859375, "actual_tokens_used": 262, "actual_cost": 0.000393}
+{"session_id": "20250913_145113", "timestamp": "2025-09-13T14:51:14.202742", "event": "batch_start", "batch_number": 2, "total_batches": 2, "token_count": 250, "estimated_cost": 0.000375}
+{"session_id": "20250913_145113", "timestamp": "2025-09-13T14:51:14.252389", "event": "batch_complete", "batch_number": 2, "time_taken": 0.04964613914489746, "actual_tokens_used": 248, "actual_cost": 0.000372}
+{"session_id": "20250913_145113", "timestamp": "2025-09-13T14:51:14.252591", "event": "progress", "level": "info", "message": "Step 5: Formatting and reconstructing document"}
+{"session_id": "20250913_145113", "timestamp": "2025-09-13T14:51:14.341564", "event": "session_complete", "output_file": "output/document_translated_hi.docx", "total_time": 0.45353221893310547, "total_tokens": 510, "total_cost": 0.0007650000000000001}
+{"session_id": "20250913_145113", "timestamp": "2025-09-13T14:51:14.341795", "event": "progress", "level": "info", "message": "Translation completed successfully in 0.45s"}
+{"session_id": "20250913_145955", "timestamp": "2025-09-13T14:59:55.272366", "event": "session_start", "input_file": "document.docx", "target_language": "Hindi", "model_name": "gpt-3.5-turbo"}
+{"session_id": "20250913_145955", "timestamp": "2025-09-13T14:59:55.273099", "event": "progress", "level": "info", "message": "Step 1: Parsing document structure"}
+{"session_id": "20250913_145955", "timestamp": "2025-09-13T14:59:55.324415", "event": "progress", "level": "info", "message": "Step 2: Analyzing document structure"}
+{"session_id": "20250913_145955", "timestamp": "2025-09-13T14:59:55.324704", "event": "progress", "level": "info", "message": "Step 3: Breaking down document into batches"}
+{"session_id": "20250913_145955", "timestamp": "2025-09-13T14:59:55.329140", "event": "progress", "level": "info", "message": "Step 4: Translating document batches"}
+{"session_id": "20250913_145955", "timestamp": "2025-09-13T14:59:55.329274", "event": "batch_start", "batch_number": 1, "total_batches": 2, "token_count": 264, "estimated_cost": 0.00039600000000000003}
+{"session_id": "20250913_145955", "timestamp": "2025-09-13T14:59:55.652450", "event": "batch_complete", "batch_number": 1, "time_taken": 0.32317304611206055, "actual_tokens_used": 262, "actual_cost": 0.000393}
+{"session_id": "20250913_145955", "timestamp": "2025-09-13T14:59:55.652695", "event": "batch_start", "batch_number": 2, "total_batches": 2, "token_count": 250, "estimated_cost": 0.000375}
+{"session_id": "20250913_145955", "timestamp": "2025-09-13T14:59:55.700591", "event": "batch_complete", "batch_number": 2, "time_taken": 0.047894954681396484, "actual_tokens_used": 248, "actual_cost": 0.000372}
+{"session_id": "20250913_145955", "timestamp": "2025-09-13T14:59:55.700718", "event": "progress", "level": "info", "message": "Step 5: Formatting and reconstructing document"}
+{"session_id": "20250913_145955", "timestamp": "2025-09-13T14:59:55.761648", "event": "session_complete", "output_file": "output/document_translated_hi.docx", "total_time": 0.4892730712890625, "total_tokens": 510, "total_cost": 0.0007650000000000001}
+{"session_id": "20250913_145955", "timestamp": "2025-09-13T14:59:55.761887", "event": "progress", "level": "info", "message": "Translation completed successfully in 0.49s"}
+{"session_id": "20250913_150116", "timestamp": "2025-09-13T15:01:16.156776", "event": "session_start", "input_file": "document.docx", "target_language": "Hindi", "model_name": "gpt-3.5-turbo"}
+{"session_id": "20250913_150116", "timestamp": "2025-09-13T15:01:16.157166", "event": "progress", "level": "info", "message": "Step 1: Parsing document structure"}
+{"session_id": "20250913_150116", "timestamp": "2025-09-13T15:01:16.217964", "event": "progress", "level": "info", "message": "Step 2: Analyzing document structure"}
+{"session_id": "20250913_150116", "timestamp": "2025-09-13T15:01:16.218340", "event": "progress", "level": "info", "message": "Step 3: Breaking down document into batches"}
+{"session_id": "20250913_150116", "timestamp": "2025-09-13T15:01:16.222962", "event": "progress", "level": "info", "message": "Step 4: Translating document batches"}
+{"session_id": "20250913_150116", "timestamp": "2025-09-13T15:01:16.223121", "event": "batch_start", "batch_number": 1, "total_batches": 2, "token_count": 264, "estimated_cost": 0.00039600000000000003}
+{"session_id": "20250913_150116", "timestamp": "2025-09-13T15:01:16.446932", "event": "batch_complete", "batch_number": 1, "time_taken": 0.22380876541137695, "actual_tokens_used": 262, "actual_cost": 0.000393}
+{"session_id": "20250913_150116", "timestamp": "2025-09-13T15:01:16.447077", "event": "batch_start", "batch_number": 2, "total_batches": 2, "token_count": 250, "estimated_cost": 0.000375}
+{"session_id": "20250913_150116", "timestamp": "2025-09-13T15:01:16.508374", "event": "batch_complete", "batch_number": 2, "time_taken": 0.0612947940826416, "actual_tokens_used": 248, "actual_cost": 0.000372}
+{"session_id": "20250913_150116", "timestamp": "2025-09-13T15:01:16.508557", "event": "progress", "level": "info", "message": "Step 5: Formatting and reconstructing document"}
+{"session_id": "20250913_150116", "timestamp": "2025-09-13T15:01:16.578305", "event": "session_complete", "output_file": "output/document_translated_hi.docx", "total_time": 0.42151403427124023, "total_tokens": 510, "total_cost": 0.0007650000000000001}
+{"session_id": "20250913_150116", "timestamp": "2025-09-13T15:01:16.578550", "event": "progress", "level": "info", "message": "Translation completed successfully in 0.42s"}
+{"session_id": "20250913_150354", "timestamp": "2025-09-13T15:03:54.146981", "event": "session_start", "input_file": "document.docx", "target_language": "Hindi", "model_name": "gpt-3.5-turbo"}
+{"session_id": "20250913_150354", "timestamp": "2025-09-13T15:03:54.147471", "event": "progress", "level": "info", "message": "Step 1: Parsing document structure"}
+{"session_id": "20250913_150354", "timestamp": "2025-09-13T15:03:54.200318", "event": "progress", "level": "info", "message": "Step 2: Analyzing document structure"}
+{"session_id": "20250913_150354", "timestamp": "2025-09-13T15:03:54.200589", "event": "progress", "level": "info", "message": "Step 3: Breaking down document into batches"}
+{"session_id": "20250913_150354", "timestamp": "2025-09-13T15:03:54.205659", "event": "progress", "level": "info", "message": "Step 4: Translating document batches"}
+{"session_id": "20250913_150354", "timestamp": "2025-09-13T15:03:54.205827", "event": "batch_start", "batch_number": 1, "total_batches": 2, "token_count": 264, "estimated_cost": 0.00039600000000000003}
+{"session_id": "20250913_150354", "timestamp": "2025-09-13T15:03:54.414240", "event": "batch_complete", "batch_number": 1, "time_taken": 0.20840978622436523, "actual_tokens_used": 262, "actual_cost": 0.000393}
+{"session_id": "20250913_150354", "timestamp": "2025-09-13T15:03:54.414410", "event": "batch_start", "batch_number": 2, "total_batches": 2, "token_count": 250, "estimated_cost": 0.000375}
+{"session_id": "20250913_150354", "timestamp": "2025-09-13T15:03:54.472987", "event": "batch_complete", "batch_number": 2, "time_taken": 0.05857396125793457, "actual_tokens_used": 248, "actual_cost": 0.000372}
+{"session_id": "20250913_150354", "timestamp": "2025-09-13T15:03:54.473248", "event": "progress", "level": "info", "message": "Step 5: Formatting and reconstructing document"}
+{"session_id": "20250913_150354", "timestamp": "2025-09-13T15:03:54.536316", "event": "session_complete", "output_file": "output/document_translated_hi.docx", "total_time": 0.3893301486968994, "total_tokens": 510, "total_cost": 0.0007650000000000001}
+{"session_id": "20250913_150354", "timestamp": "2025-09-13T15:03:54.536567", "event": "progress", "level": "info", "message": "Translation completed successfully in 0.39s"}
+{"session_id": "20250913_150543", "timestamp": "2025-09-13T15:05:43.763193", "event": "session_start", "input_file": "document.docx", "target_language": "Hindi", "model_name": "gpt-3.5-turbo"}
+{"session_id": "20250913_150543", "timestamp": "2025-09-13T15:05:43.763697", "event": "progress", "level": "info", "message": "Step 1: Parsing document structure"}
+{"session_id": "20250913_150543", "timestamp": "2025-09-13T15:05:43.832583", "event": "progress", "level": "info", "message": "Step 2: Analyzing document structure"}
+{"session_id": "20250913_150543", "timestamp": "2025-09-13T15:05:43.832832", "event": "progress", "level": "info", "message": "Step 3: Breaking down document into batches"}
+{"session_id": "20250913_150543", "timestamp": "2025-09-13T15:05:43.837806", "event": "progress", "level": "info", "message": "Step 4: Translating document batches"}
+{"session_id": "20250913_150543", "timestamp": "2025-09-13T15:05:43.838011", "event": "batch_start", "batch_number": 1, "total_batches": 2, "token_count": 264, "estimated_cost": 0.00039600000000000003}
+{"session_id": "20250913_150543", "timestamp": "2025-09-13T15:05:44.080712", "event": "batch_complete", "batch_number": 1, "time_taken": 0.24269890785217285, "actual_tokens_used": 262, "actual_cost": 0.000393}
+{"session_id": "20250913_150543", "timestamp": "2025-09-13T15:05:44.080868", "event": "batch_start", "batch_number": 2, "total_batches": 2, "token_count": 250, "estimated_cost": 0.000375}
+{"session_id": "20250913_150543", "timestamp": "2025-09-13T15:05:44.135712", "event": "batch_complete", "batch_number": 2, "time_taken": 0.05484271049499512, "actual_tokens_used": 248, "actual_cost": 0.000372}
+{"session_id": "20250913_150543", "timestamp": "2025-09-13T15:05:44.135838", "event": "progress", "level": "info", "message": "Step 5: Formatting and reconstructing document"}
+{"session_id": "20250913_150543", "timestamp": "2025-09-13T15:05:44.199965", "event": "session_complete", "output_file": "output/document_translated_hi.docx", "total_time": 0.4367637634277344, "total_tokens": 510, "total_cost": 0.0007650000000000001}
+{"session_id": "20250913_150543", "timestamp": "2025-09-13T15:05:44.200185", "event": "progress", "level": "info", "message": "Translation completed successfully in 0.44s"}
+{"session_id": "20250913_150629", "timestamp": "2025-09-13T15:06:29.437534", "event": "session_start", "input_file": "document.docx", "target_language": "Hindi", "model_name": "gpt-3.5-turbo"}
+{"session_id": "20250913_150629", "timestamp": "2025-09-13T15:06:29.437967", "event": "progress", "level": "info", "message": "Step 1: Parsing document structure"}
+{"session_id": "20250913_150629", "timestamp": "2025-09-13T15:06:29.486685", "event": "progress", "level": "info", "message": "Step 2: Analyzing document structure"}
+{"session_id": "20250913_150629", "timestamp": "2025-09-13T15:06:29.486948", "event": "progress", "level": "info", "message": "Step 3: Breaking down document into batches"}
+{"session_id": "20250913_150629", "timestamp": "2025-09-13T15:06:29.500324", "event": "progress", "level": "info", "message": "Step 4: Translating document batches"}
+{"session_id": "20250913_150629", "timestamp": "2025-09-13T15:06:29.500546", "event": "batch_start", "batch_number": 1, "total_batches": 2, "token_count": 264, "estimated_cost": 0.00039600000000000003}
+{"session_id": "20250913_150629", "timestamp": "2025-09-13T15:07:02.863441", "event": "batch_complete", "batch_number": 1, "time_taken": 33.36286807060242, "actual_tokens_used": 1429, "actual_cost": 0.0021435}
+{"session_id": "20250913_150629", "timestamp": "2025-09-13T15:07:02.865540", "event": "batch_start", "batch_number": 2, "total_batches": 2, "token_count": 250, "estimated_cost": 0.000375}
+{"session_id": "20250913_150629", "timestamp": "2025-09-13T15:07:11.020556", "event": "batch_complete", "batch_number": 2, "time_taken": 8.15498423576355, "actual_tokens_used": 441, "actual_cost": 0.0006615}
+{"session_id": "20250913_150629", "timestamp": "2025-09-13T15:07:11.021406", "event": "progress", "level": "info", "message": "Step 5: Formatting and reconstructing document"}
+{"session_id": "20250913_150629", "timestamp": "2025-09-13T15:07:11.090274", "event": "session_complete", "output_file": "output/document_translated_hi.docx", "total_time": 41.652655839920044, "total_tokens": 1870, "total_cost": 0.002805}
+{"session_id": "20250913_150629", "timestamp": "2025-09-13T15:07:11.090504", "event": "progress", "level": "info", "message": "Translation completed successfully in 41.65s"}
+{"session_id": "20250913_150953", "timestamp": "2025-09-13T15:09:53.584740", "event": "session_start", "input_file": "document.docx", "target_language": "Hindi", "model_name": "gpt-3.5-turbo"}
+{"session_id": "20250913_150953", "timestamp": "2025-09-13T15:09:53.585377", "event": "progress", "level": "info", "message": "Step 1: Parsing document structure"}
+{"session_id": "20250913_150953", "timestamp": "2025-09-13T15:09:53.643619", "event": "progress", "level": "info", "message": "Step 2: Analyzing document structure"}
+{"session_id": "20250913_150953", "timestamp": "2025-09-13T15:09:53.643874", "event": "progress", "level": "info", "message": "Step 3: Breaking down document into batches"}
+{"session_id": "20250913_150953", "timestamp": "2025-09-13T15:09:53.649103", "event": "progress", "level": "info", "message": "Step 4: Translating document batches"}
+{"session_id": "20250913_150953", "timestamp": "2025-09-13T15:09:53.649272", "event": "batch_start", "batch_number": 1, "total_batches": 2, "token_count": 264, "estimated_cost": 0.00039600000000000003}
+{"session_id": "20250913_150953", "timestamp": "2025-09-13T15:10:36.263396", "event": "batch_complete", "batch_number": 1, "time_taken": 42.61410880088806, "actual_tokens_used": 1475, "actual_cost": 0.0022125}
+{"session_id": "20250913_150953", "timestamp": "2025-09-13T15:10:36.264081", "event": "batch_start", "batch_number": 2, "total_batches": 2, "token_count": 250, "estimated_cost": 0.000375}
+{"session_id": "20250913_150953", "timestamp": "2025-09-13T15:10:43.425598", "event": "batch_complete", "batch_number": 2, "time_taken": 7.1614990234375, "actual_tokens_used": 401, "actual_cost": 0.0006015}
+{"session_id": "20250913_150953", "timestamp": "2025-09-13T15:10:43.426262", "event": "progress", "level": "info", "message": "Step 5: Formatting and reconstructing document"}
+{"session_id": "20250913_150953", "timestamp": "2025-09-13T15:10:43.507751", "event": "session_complete", "output_file": "output/document_translated_hi.docx", "total_time": 49.9230010509491, "total_tokens": 1876, "total_cost": 0.002814}
+{"session_id": "20250913_150953", "timestamp": "2025-09-13T15:10:43.507985", "event": "progress", "level": "info", "message": "Translation completed successfully in 49.92s"}

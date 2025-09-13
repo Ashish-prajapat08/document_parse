@@ -126,6 +126,7 @@ class TranslationFlow:
             self.logger.log_session_start(input_doc, self.target_language, self.model_name)
             
             # Step 1: Parse document
+
             self.logger.log_progress("Step 1: Parsing document structure")
             document_data = self._parse_document_with_retry(input_doc)
             self.flow_state["document_data"] = document_data
@@ -209,6 +210,7 @@ class TranslationFlow:
                 if attempt == self.retry_attempts - 1:
                     raise e
                 self.logger.log_error("identification_error", f"Attempt {attempt + 1} failed: {str(e)}")
+                
                 time.sleep(self.retry_delay)
     
     def _breakdown_document_with_retry(self, document_data: Dict[str, Any], 
@@ -306,7 +308,7 @@ class TranslationFlow:
     def _generate_output_document(self, formatted_document: Dict[str, Any], input_doc: str) -> str:
         """Generate the final output document."""
         # Create output directory
-        output_dir = Path("output")
+        output_dir = Path("–")
         output_dir.mkdir(exist_ok=True)
         
         # Generate output filename

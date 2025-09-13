@@ -69,7 +69,7 @@ def get_api_key(provider: str) -> Optional[str]:
             print("Please set it with: export OPENAI_API_KEY='your-api-key'")
         return api_key
     elif provider.lower() == "groq":
-        api_key = ""
+        api_key = os.getenv("GROQ_API_KEY")
         if not api_key:
             print("❌ Error: GROQ_API_KEY environment variable not set.")
             print("Please set it with: export GROQ_API_KEY='your-api-key'")
@@ -156,12 +156,17 @@ Environment Variables:
     
     args = parser.parse_args()
     
+    print("control reached in here")
+
     # Setup environment
     setup_environment()
+    
     
     # Validate input file
     if not validate_input_file(args.input_file):
         sys.exit(1)
+
+        print("control 2")
     
     # Get API key
     api_key = get_api_key(args.provider)
@@ -175,6 +180,9 @@ Environment Variables:
     # Ensure output is in output directory
     output_path = Path("output") / Path(args.output).name
     
+    print("control 3\n")
+
+
     print("🚀 Academic Document Translation System")
     print("=" * 50)
     print(f"📄 Input file: {args.input_file}")
@@ -198,12 +206,18 @@ Environment Variables:
             retry_delay=1.0
         )
         
+        print("control 44")
         # Run translation flow
+
+        print("control 45")
         print(f"\n🌐 Starting translation flow to {args.target_language}...")
+        print("control 69")
+
+
         start_time = time.time()
         
-        results = flow.run(args.input_file, args.target_language)
-        
+        results = flow.run("document.docx", args.target_language)
+        print("control 809000")
         total_time = time.time() - start_time
         
         if results["success"]:
